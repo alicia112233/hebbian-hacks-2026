@@ -8,6 +8,7 @@ Register workshop items with the camera, scan them in to count them, and alert t
   - **Unknown objects:** the photo, time and Gemini's description go to the manager chat; register them from the result or from Logs.
 - **Catalog** (`/catalog`): grid or list view, search, category and due filters, sorting. Items not checked in 7 days are flagged. Open an item for its photos, details, count and scan log.
 - **Logs** (`/logs`): every registration, scan, unknown object and catalog change (photo, count, edit, delete, manager log cleared) with the exact time, photo and details. Filter by type, date and search; open a row to compare the capture with the item's reference photo, confidence and what Gemini saw.
+- **Film** (`film/`): a 30-second 3D simulation of the robotic station. An SO-101 arm with a wrist camera picks each item, shows its barcode to the station camera, then counts it or sets it aside. See [film/README.md](film/README.md).
 - **Manager** (`/phone`): phone-style chat that receives unknown-object alerts. **Clear log** removes all manager alerts on every device after confirmation; catalog items, photos and scan history are kept.
 
 ## Run
