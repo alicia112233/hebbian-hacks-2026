@@ -4,6 +4,7 @@ A 30-second 3D simulation of the robotic version of the station: an SO-101 arm w
 
 - `index.html`: plays the film live in the browser, with play/pause and a scrubber. Serve the folder over HTTP (for example `npx serve .`) and open it; `file://` can't load the meshes.
 - `workshop-sorter-sim.mp4`: the rendered video (1920×1080, 30 fps, with scanner sound effects).
+- `workshop-sorter-demo-60s.mp4`: the 1-minute demo: the title card, real SO-101 footage from the hackathon (grip, pickup, inspection, release, empty-wrapper trial) and then the simulated scan, count and unknown-item loop.
 - `render.mjs`: renders the MP4 frame by frame. Every frame is a pure function of time, so renders are exact.
 
 ```
