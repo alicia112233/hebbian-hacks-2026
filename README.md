@@ -1,24 +1,16 @@
 # hebbian-hacks-2026
 
-Charades where Gemini guesses. Record a 5-second action, read the guess, mark it correct or wrong.
+One folder per project. Each is a separate Next.js app with its own `.env` and `npm install`.
 
-## Run
+| Folder | What it is |
+|---|---|
+| [`charades/`](charades/) | Record a 5-second action; Gemini guesses it; mark the guess correct or wrong. |
+| [`workshop-sorter/`](workshop-sorter/) | Register workshop items with the camera, scan them in to count them, flag unknown objects to a manager chat. |
 
-1. Add your key to `.env`:
+Run either one from its folder:
 
-   ```
-   GEMINI_API_KEY=your-key
-   ```
-
-   Optional: `GEMINI_MODEL` (default `gemini-3.8-flash`).
-
-2. Install and start:
-
-   ```
-   npm install
-   npm run dev
-   ```
-
-3. Open http://localhost:3000 and allow camera access.
-
-History (clips, guesses, marks) is stored in the browser on this machine. Every guess is a billed Gemini request.
+```
+cd workshop-sorter
+npm install
+npm run dev
+```
